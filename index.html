@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{
+    background-color:pink;
+    font-family: Arial;
+    background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.weather-app{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    width:300px;
+}
+
+input{
+    padding:10px;
+    width:70%;
+    margin-bottom:10px;
+}
+
+button{
+    padding:10px 15px;
+    background:#007BFF;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+#weatherResult{
+    margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<div class="weather-app">
+    <h1 style> Weather Info App</h1>
+    <img src="sun.png"height="90">
+
+    <input type="text" id="cityInput" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+  
+
+    <div id="weatherResult"></div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html> 
